@@ -3,6 +3,6 @@ Advanced Diploma in Applications Development graduate looking for juniour/gradua
 
 **Currently learning/building:** Java 21, Spring Boot, PostgreSQL, Docker
 
-**Currently building:** a payments API (coming soon)
+[**Recently built:**](https://payments-api-sn7z.onrender.com/swagger-ui/index.html#/)
 
 📫 LinkedIn: <https://www.linkedin.com/in/kgatliso-mmekoe-237526224/>
